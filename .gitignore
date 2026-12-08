@@ -1,0 +1,9 @@
+data/
+results/
+figures/
+*.h5ad
+*.rds
+*.mtx
+.ipynb_checkpoints/
+.Rhistory
+.RData
